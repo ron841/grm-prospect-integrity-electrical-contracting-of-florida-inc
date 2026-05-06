@@ -1,0 +1,61 @@
+{
+  "clusters": [
+    {
+      "hex": "#ffffff",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "frequency_pct": 81.83,
+      "confidence": 1.0
+    },
+    {
+      "hex": "#110e0e",
+      "rgb": [
+        17,
+        14,
+        14
+      ],
+      "frequency_pct": 6.37,
+      "confidence": 1.0
+    },
+    {
+      "hex": "#615856",
+      "rgb": [
+        97,
+        88,
+        86
+      ],
+      "frequency_pct": 5.19,
+      "confidence": 0.993
+    },
+    {
+      "hex": "#b3a7a5",
+      "rgb": [
+        179,
+        167,
+        165
+      ],
+      "frequency_pct": 5.06,
+      "confidence": 0.998
+    },
+    {
+      "hex": "#cf1e1e",
+      "rgb": [
+        207,
+        30,
+        30
+      ],
+      "frequency_pct": 1.55,
+      "confidence": 0.996
+    }
+  ],
+  "background_excluded": {
+    "hex": "#f0f0f0",
+    "frequency_pct": 81.12
+  },
+  "n_pixels_analyzed": 37218,
+  "k": 5,
+  "low_confidence_run": false
+}

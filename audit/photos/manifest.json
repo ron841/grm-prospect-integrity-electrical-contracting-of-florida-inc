@@ -1,0 +1,490 @@
+[
+  {
+    "filename": "01-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "02-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "03-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "04-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "05-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "06-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "07-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "08-gbp-owner-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "09-gbp-customer-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "10-gbp-customer-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "gbp",
+    "customer_attributed": false,
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-cover-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-01-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-02-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-03-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-04-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-05-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-06-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-07-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-08-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-09-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-10-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-11-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-12-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-13-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-14-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-15-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-16-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-17-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-18-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-19-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-20-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-21-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-22-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-23-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-24-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-25-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-26-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-27-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-28-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-29-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-30-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-31-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-32-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-33-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-34-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-35-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-36-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-37-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-38-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-39-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-40-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-41-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-42-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-43-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-44-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-45-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-46-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-47-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-48-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-49-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  },
+  {
+    "filename": "fb-page-photo-50-integrity-electrical-contracting-of-florida-inc.jpg",
+    "source": "fb",
+    "customer_attributed": "[gap]",
+    "caption_text": "[gap]",
+    "suggested_slot": "[pending-design]",
+    "operator_veto": null
+  }
+]

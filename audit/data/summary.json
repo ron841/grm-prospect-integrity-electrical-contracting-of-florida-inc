@@ -1,0 +1,37 @@
+{
+  "business_name": "Integrity Electrical Contracting of Florida Inc.",
+  "owner_name": "[pending-walkthrough]",
+  "nap": {
+    "street": "7325 Southeast 105th Place",
+    "city": "Belleview",
+    "state": "FL",
+    "zip": "34420",
+    "phone": "(352) 307-6335",
+    "email": "[gap]"
+  },
+  "hours_by_day": {
+    "Monday": "7:30 AM – 5:00 PM",
+    "Tuesday": "7:30 AM – 5:00 PM",
+    "Wednesday": "7:30 AM – 5:00 PM",
+    "Thursday": "7:30 AM – 5:00 PM",
+    "Friday": "7:30 AM – 5:00 AM",
+    "Saturday": "9:00 AM – 12:00 PM",
+    "Sunday": "Closed"
+  },
+  "services": [
+    "electrical",
+    "hvac",
+    "door-window",
+    "auto-repair"
+  ],
+  "trades": [
+    "electrician"
+  ],
+  "founded_year": "[gap]",
+  "google_place_id": "ChIJy-BZ5zTP54gRfo78eg_6t7g",
+  "gbp_rating": 4.8,
+  "gbp_review_count": 106,
+  "fb_url": "https://www.facebook.com/Integrityelectric1/",
+  "instagram_url": "[verification-deferred]",
+  "website_status": "facebook-only: https://www.facebook.com/Integrityelectric1/"
+}

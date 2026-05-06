@@ -1,0 +1,575 @@
+{
+  "id": "ChIJy-BZ5zTP54gRfo78eg_6t7g",
+  "types": [
+    "electrician",
+    "point_of_interest",
+    "service",
+    "establishment"
+  ],
+  "nationalPhoneNumber": "(352) 307-6335",
+  "internationalPhoneNumber": "+1 352-307-6335",
+  "formattedAddress": "7325 SE 105th Pl, Belleview, FL 34420, USA",
+  "addressComponents": [
+    {
+      "longText": "7325",
+      "shortText": "7325",
+      "types": [
+        "street_number"
+      ],
+      "languageCode": "en-US"
+    },
+    {
+      "longText": "Southeast 105th Place",
+      "shortText": "SE 105th Pl",
+      "types": [
+        "route"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Belleview",
+      "shortText": "Belleview",
+      "types": [
+        "locality",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Marion County",
+      "shortText": "Marion County",
+      "types": [
+        "administrative_area_level_2",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "Florida",
+      "shortText": "FL",
+      "types": [
+        "administrative_area_level_1",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "United States",
+      "shortText": "US",
+      "types": [
+        "country",
+        "political"
+      ],
+      "languageCode": "en"
+    },
+    {
+      "longText": "34420",
+      "shortText": "34420",
+      "types": [
+        "postal_code"
+      ],
+      "languageCode": "en-US"
+    }
+  ],
+  "location": {
+    "latitude": 29.069234599999998,
+    "longitude": -82.0315117
+  },
+  "rating": 4.8,
+  "googleMapsUri": "https://maps.google.com/?cid=13310382168111615614&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA",
+  "websiteUri": "https://www.facebook.com/Integrityelectric1/",
+  "regularOpeningHours": {
+    "openNow": false,
+    "periods": [
+      {
+        "open": {
+          "day": 1,
+          "hour": 7,
+          "minute": 30
+        },
+        "close": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 7,
+          "minute": 30
+        },
+        "close": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 7,
+          "minute": 30
+        },
+        "close": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 7,
+          "minute": 30
+        },
+        "close": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 7,
+          "minute": 30
+        },
+        "close": {
+          "day": 6,
+          "hour": 5,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 9,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0
+        }
+      }
+    ],
+    "weekdayDescriptions": [
+      "Monday: 7:30 AM – 5:00 PM",
+      "Tuesday: 7:30 AM – 5:00 PM",
+      "Wednesday: 7:30 AM – 5:00 PM",
+      "Thursday: 7:30 AM – 5:00 PM",
+      "Friday: 7:30 AM – 5:00 AM",
+      "Saturday: 9:00 AM – 12:00 PM",
+      "Sunday: Closed"
+    ],
+    "nextOpenTime": "2026-05-06T11:30:00Z"
+  },
+  "businessStatus": "OPERATIONAL",
+  "userRatingCount": 106,
+  "displayName": {
+    "text": "Integrity Electrical Contracting of Florida Inc.",
+    "languageCode": "en"
+  },
+  "primaryTypeDisplayName": {
+    "text": "Electrician",
+    "languageCode": "en-US"
+  },
+  "currentOpeningHours": {
+    "openNow": false,
+    "periods": [
+      {
+        "open": {
+          "day": 1,
+          "hour": 7,
+          "minute": 30,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 11
+          }
+        },
+        "close": {
+          "day": 1,
+          "hour": 17,
+          "minute": 0,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 11
+          }
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 7,
+          "minute": 30,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 5
+          }
+        },
+        "close": {
+          "day": 2,
+          "hour": 17,
+          "minute": 0,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 5
+          }
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 7,
+          "minute": 30,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 6
+          }
+        },
+        "close": {
+          "day": 3,
+          "hour": 17,
+          "minute": 0,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 6
+          }
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 7,
+          "minute": 30,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 7
+          }
+        },
+        "close": {
+          "day": 4,
+          "hour": 17,
+          "minute": 0,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 7
+          }
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 7,
+          "minute": 30,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 8
+          }
+        },
+        "close": {
+          "day": 6,
+          "hour": 5,
+          "minute": 0,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 9
+          }
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 9,
+          "minute": 0,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 9
+          }
+        },
+        "close": {
+          "day": 6,
+          "hour": 12,
+          "minute": 0,
+          "date": {
+            "year": 2026,
+            "month": 5,
+            "day": 9
+          }
+        }
+      }
+    ],
+    "weekdayDescriptions": [
+      "Monday: 7:30 AM – 5:00 PM",
+      "Tuesday: 7:30 AM – 5:00 PM",
+      "Wednesday: 7:30 AM – 5:00 PM",
+      "Thursday: 7:30 AM – 5:00 PM",
+      "Friday: 7:30 AM – 5:00 AM",
+      "Saturday: 9:00 AM – 12:00 PM",
+      "Sunday: Closed"
+    ],
+    "nextOpenTime": "2026-05-06T11:30:00Z"
+  },
+  "primaryType": "electrician",
+  "reviews": [
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/reviews/Ci9DQUlRQUNvZENodHljRjlvT25CNFRXSk1kVzAxTmtkR1VubzJjbE5vTlhWc1FrRRAB",
+      "relativePublishTimeDescription": "2 months ago",
+      "rating": 5,
+      "text": {
+        "text": "I called Integrity Electrical Contracting of Florida to correct the work of a previous electrician that wired a new swimming pool heat pump. Mathew answered the phone and set up an appointment for that afternoon. Matt arrived on schedule and proceeded to correct the issues within 1 hour. I couldn't be happier with the service and highly recommend Integrity Electrical Contracting of Florida.",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "I called Integrity Electrical Contracting of Florida to correct the work of a previous electrician that wired a new swimming pool heat pump. Mathew answered the phone and set up an appointment for that afternoon. Matt arrived on schedule and proceeded to correct the issues within 1 hour. I couldn't be happier with the service and highly recommend Integrity Electrical Contracting of Florida.",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "J Winnett",
+        "uri": "https://www.google.com/maps/contrib/106042756061439974606/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjUrtaNZZgS1uwNNCnZhR2VNokn7XLNR8N3Hh-JMPby4NPmATePN=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2026-03-02T15:39:23.534058903Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT25CNFRXSk1kVzAxTmtkR1VubzJjbE5vTlhWc1FrRRAB&d=17924085&t=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT25CNFRXSk1kVzAxTmtkR1VubzJjbE5vTlhWc1FrRRAB!2m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pKSVdESjVkemRGZDFjNVRrbHJPSGR6ZVdwblVuYxAB",
+      "relativePublishTimeDescription": "9 months ago",
+      "rating": 5,
+      "text": {
+        "text": "Recently Purchased A Home & Were Looking To Get A Generator Inlet Switch Installed. I Called Multiple Companies To Set Up Estimates, However Matthew Was The Only One To Actually Answer The Phone! He Scheduled Us For The Very Next Day For A Free Estimate and He Showed Up At The Exact Time We Discussed!  While Here We He Made Us Feel He Was Knowledgeable In With The Scope Of Work We Were Seeking To Have Done. We Felt Comfortable And Not Pressured At All. His Communication Was Exceptional His Prices Were Spot On With Other Companies We Received Estimates From. We Chose To Move Forward With Integrity Electrical Contracting of Florida. I Made The Call Wednesday To Schedule An Estimate, Matthew Came Out Thursday To Give The Estimate and The Work Was Completed On Monday Afternoon By Their Team! They Installed Another Inlet Switch A Few Houses Down And The Neighbor Had The Same Experience As We Did! Every Encounter Was Hands Down 5 Stars! We Highly Recommend & Will Use Them In The Future If Needed!",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "Recently Purchased A Home & Were Looking To Get A Generator Inlet Switch Installed. I Called Multiple Companies To Set Up Estimates, However Matthew Was The Only One To Actually Answer The Phone! He Scheduled Us For The Very Next Day For A Free Estimate and He Showed Up At The Exact Time We Discussed!  While Here We He Made Us Feel He Was Knowledgeable In With The Scope Of Work We Were Seeking To Have Done. We Felt Comfortable And Not Pressured At All. His Communication Was Exceptional His Prices Were Spot On With Other Companies We Received Estimates From. We Chose To Move Forward With Integrity Electrical Contracting of Florida. I Made The Call Wednesday To Schedule An Estimate, Matthew Came Out Thursday To Give The Estimate and The Work Was Completed On Monday Afternoon By Their Team! They Installed Another Inlet Switch A Few Houses Down And The Neighbor Had The Same Experience As We Did! Every Encounter Was Hands Down 5 Stars! We Highly Recommend & Will Use Them In The Future If Needed!",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "Kaliway Fields",
+        "uri": "https://www.google.com/maps/contrib/117570450543105925643/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocKo386YC-uNJwtROLQ5HvmHtqQPx0bWFTc9KzfjyzjzXe9Fzw=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2025-07-10T15:26:18.580270065Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2pKSVdESjVkemRGZDFjNVRrbHJPSGR6ZVdwblVuYxAB&d=17924085&t=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pKSVdESjVkemRGZDFjNVRrbHJPSGR6ZVdwblVuYxAB!2m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/reviews/Ci9DQUlRQUNvZENodHljRjlvT214dE5VUjJhVlpaTTNGclVIQk9iMHRLWVVkTWVIYxAB",
+      "relativePublishTimeDescription": "4 months ago",
+      "rating": 2,
+      "text": {
+        "text": "Had to update my initial review of 5 stars. I gave Matthew the new and upcoming owner of Integrity Electric $1900 worth of business and I even tipped the whole crew and himself since I felt they did a great job.\n\nMy issue was one of the outlets I paid to be fixed had power, but I wasn’t getting power to the other 3 outlets in the same circuit.\n\nI reached out to Matthew through text and email and he never bothered to respond in over a month. I finally called and he answered and he said he would get back to me although he never did. I finally reached out again and he finally said he would have one of his guys stop by.\n\nHis worker Justin is awesome and was able to see that it was just an outlet that needed to be installed to complete the circuit to the other outlets. (Took 5 min to find the issue).\n\nJustin leaves and shortly comes back to my door saying the owner (Matthew) says he needs to charge me $175 for coming to the house which I thought was crazy.  I ended up speaking with Matthew on the phone and he basically said that I paid to troubleshoot a cut wire and not to install an outlet so since the issue was my lack of knowledge in knowing about electric I had to pay. If the issue was his fault then he wouldn’t have charged.\n\nHe never mentioned to me before he sent his worker that I would be getting charged $175. We went back and forth for a few minutes and he said to just forget it and to never call him again because I didn’t “value” his work.\n\nAt the end I tried to explain that it has nothing to do with his work since they obviously did a great job. But to just pop $175 bill and not even let the customer know before hand leaves a bad taste in the mouth. At the end I still offered to pay half the charge of $87.50 and he accepted or so I thought.\n\nAfter that he never sent me the invoice, so I reached out a final time so I could pay and he just ignored once again.  At the end of the day great work but man that customer service is seriously lacking.. I am curious to see how fast he will respond to a review though… guess we’ll find out.",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "Had to update my initial review of 5 stars. I gave Matthew the new and upcoming owner of Integrity Electric $1900 worth of business and I even tipped the whole crew and himself since I felt they did a great job.\n\nMy issue was one of the outlets I paid to be fixed had power, but I wasn’t getting power to the other 3 outlets in the same circuit.\n\nI reached out to Matthew through text and email and he never bothered to respond in over a month. I finally called and he answered and he said he would get back to me although he never did. I finally reached out again and he finally said he would have one of his guys stop by.\n\nHis worker Justin is awesome and was able to see that it was just an outlet that needed to be installed to complete the circuit to the other outlets. (Took 5 min to find the issue).\n\nJustin leaves and shortly comes back to my door saying the owner (Matthew) says he needs to charge me $175 for coming to the house which I thought was crazy.  I ended up speaking with Matthew on the phone and he basically said that I paid to troubleshoot a cut wire and not to install an outlet so since the issue was my lack of knowledge in knowing about electric I had to pay. If the issue was his fault then he wouldn’t have charged.\n\nHe never mentioned to me before he sent his worker that I would be getting charged $175. We went back and forth for a few minutes and he said to just forget it and to never call him again because I didn’t “value” his work.\n\nAt the end I tried to explain that it has nothing to do with his work since they obviously did a great job. But to just pop $175 bill and not even let the customer know before hand leaves a bad taste in the mouth. At the end I still offered to pay half the charge of $87.50 and he accepted or so I thought.\n\nAfter that he never sent me the invoice, so I reached out a final time so I could pay and he just ignored once again.  At the end of the day great work but man that customer service is seriously lacking.. I am curious to see how fast he will respond to a review though… guess we’ll find out.",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "Giovanni Torres",
+        "uri": "https://www.google.com/maps/contrib/102781244622879730215/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIVSNH9k6EwOJq6rqAzOAc-tz7cKQWMDp1eIgPmzdJSlM2NnQ=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2025-12-16T06:05:18.921631579Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT214dE5VUjJhVlpaTTNGclVIQk9iMHRLWVVkTWVIYxAB&d=17924085&t=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT214dE5VUjJhVlpaTTNGclVIQk9iMHRLWVVkTWVIYxAB!2m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/reviews/Ci9DQUlRQUNvZENodHljRjlvT2tab2VVRk5hVFJ3UVZkYVIyUjZTVzgxYnpsRGFrRRAB",
+      "relativePublishTimeDescription": "10 months ago",
+      "rating": 5,
+      "text": {
+        "text": "My utility pole on my property rotted and needed to be replaced, I called a few places many of which didn’t install the poles themselves and would need it installed prior to them showing up.\n\nI called Integrity and spoke to Mathew and within an hour he was able to come over and give me a free estimate. Within 10 minutes of looking at it all he immediately knew what had to be done and with some back and forth between us we figured out I wasn’t a professional pole installer or electrician.\n\nWith a quote and a plan we were able to get the permitting done and the next day the pole/new panel installed. Mathew sent over Rob and Justin who worked in the rain and the summer heat tirelessly. They went above and beyond even switching over my internet box for me onto the new pole and checking all the wiring to ensure that everything would be cleared by the inspector and was safe!!!\n\nThis team at Integrity I truly believe know what that word means, I loved every minute talking to them and learning from them, I will 100% be using Integrity again for my electrical needs!",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "My utility pole on my property rotted and needed to be replaced, I called a few places many of which didn’t install the poles themselves and would need it installed prior to them showing up.\n\nI called Integrity and spoke to Mathew and within an hour he was able to come over and give me a free estimate. Within 10 minutes of looking at it all he immediately knew what had to be done and with some back and forth between us we figured out I wasn’t a professional pole installer or electrician.\n\nWith a quote and a plan we were able to get the permitting done and the next day the pole/new panel installed. Mathew sent over Rob and Justin who worked in the rain and the summer heat tirelessly. They went above and beyond even switching over my internet box for me onto the new pole and checking all the wiring to ensure that everything would be cleared by the inspector and was safe!!!\n\nThis team at Integrity I truly believe know what that word means, I loved every minute talking to them and learning from them, I will 100% be using Integrity again for my electrical needs!",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "Micah Hyatt",
+        "uri": "https://www.google.com/maps/contrib/111215793465732046979/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIBygPVZlVhZbg1JuhhczwKBcpo9ug4uAS6mjLvuQJaHnBPIg=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2025-06-20T16:52:11.472843647Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=Ci9DQUlRQUNvZENodHljRjlvT2tab2VVRk5hVFJ3UVZkYVIyUjZTVzgxYnpsRGFrRRAB&d=17924085&t=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tab2VVRk5hVFJ3UVZkYVIyUjZTVzgxYnpsRGFrRRAB!2m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/reviews/ChZDSUhNMG9nS0VJQ0FnSUNEdjl5dGZREAE",
+      "relativePublishTimeDescription": "2 years ago",
+      "rating": 5,
+      "text": {
+        "text": "Matt and his crew did a great job on my shop project. Great communication and attention to details. They were accommodating as we made plenty of changes and additions throughout the project. They installed bay lights, outlets, switches, panels, underground wire, the whole 9 yards! I highly recommend!",
+        "languageCode": "en"
+      },
+      "originalText": {
+        "text": "Matt and his crew did a great job on my shop project. Great communication and attention to details. They were accommodating as we made plenty of changes and additions throughout the project. They installed bay lights, outlets, switches, panels, underground wire, the whole 9 yards! I highly recommend!",
+        "languageCode": "en"
+      },
+      "authorAttribution": {
+        "displayName": "Zach Smallridge",
+        "uri": "https://www.google.com/maps/contrib/100506307625154117911/reviews",
+        "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIo5utNQNNOLM_7-2Rm0uMS3xqznA2bWXrzWuB1h86UtiB9Aw=s128-c0x00000000-cc-rp-mo"
+      },
+      "publishTime": "2024-04-03T22:18:31.398653Z",
+      "flagContentUri": "https://www.google.com/local/content/rap/report?postId=ChZDSUhNMG9nS0VJQ0FnSUNEdjl5dGZREAE&d=17924085&t=1",
+      "googleMapsUri": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sChZDSUhNMG9nS0VJQ0FnSUNEdjl5dGZREAE!2m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    }
+  ],
+  "photos": [
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-tQ6inL6ez3IbJapnWZyQZqJan_ig8mWAnBj0x1SRKkexAMxK-iaBNw1GucARkm1uzsq9lH1GS0M-Wg5eepofxRJxZdSjH80eIz7dxmakjozZhPPmqrINjMgg30qRzJ6tie7PiKWt-4CLCe5TTPgZUNlZ7fnqltQa25x3mMgv9a7B69msSA_Ym3LBrQIf-i7RtjB-SGaLc1MVO_fcTTrv2170pUIpeIm8_w3RNJ2OvtO2jOSOrTFOQE0P_eR6QgAvUCaRLbV4cs5Y5LxKt0gZdk_Wh4zMD0VtGf-Sh4yWlAwQ",
+      "widthPx": 828,
+      "heightPx": 639,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipPlt8-D6TznWbdifvXzo3VFVJIzFXxWukCGtP3l&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipPlt8-D6TznWbdifvXzo3VFVJIzFXxWukCGtP3l!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-u6lFB_DX9TUqL8SQoBFKhs4ZiRW-4gErmZly71Cr4FR4qyimq1_mQzP3oknAh-apFyFVn_SeKto595N9hWf8HZUn7sR47cu3_4TATcwSTaB3L2BrtSejvoYtwcDmb4onDHsdgzNWpKGOu6Yb2anF7KGsBtJNXxLAxoFAj5BMFF2X5dsdzu5n1Q5nOsh6nvIzgsv9Crsz3zpj6r4_i7szkvzVtwdgza6tct8JmNs3FmaNDidHFT96MtbFXy1GKxCcIZqp6BbtW2RCbdLyRvluT567Ba85MCplQ5bn41ftHHlQ",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipM01qJeXtyZ5BQdUHtDeu_adlaFrvcTLoONzFWW&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipM01qJeXtyZ5BQdUHtDeu_adlaFrvcTLoONzFWW!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-upH8ByFFysc7Ww-i1v0bVo2qJNw5gcIG6RgwXJ5WoJN3k9c-4DWtLV1IqwgTJyQdE1e5aF_U5EsVLYIrm966ax8sr1KDI01woHxd1WHDP8StlSo_gf9jRDGY9Et4m7DdBgCqrRaWspe9n0rTlZuexsN9247hJMb20hexacetwtpkVCb3_n5QUVCYnEaeYf1raTgd0Fz_cWq-Egvl45Cto6r0upZG4mheDDtgBG6J_5tkLaCcnJlK43ZyKD9e7c-swwOtBZzD9SX2K26uwAtXd67eID30Ush3SCXT_mWG7unQ",
+      "widthPx": 1500,
+      "heightPx": 2000,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipPPrWz4u64hFQkkQ4lkKiMsYmNO84gQtbg37AWd&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipPPrWz4u64hFQkkQ4lkKiMsYmNO84gQtbg37AWd!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-t5p8CJxqccwaO80FOMLuZP4j5g5DFyXwf6D0skqa80FjMMdoKfkeA1d1P9nSjZ-a3A-XXCrOrFRFj5UVMjw2bi2eItumut49xEnY--aLc_axnPRIDhytkS0Rtg-NsjD2nSQ6-S0F7WecbCCAJTbiv0erRIEy_1m_vZGi90_vNO6E3qFt6lbt0c7DAFhLe2vCJUOxqCn7HyJvpicRAA8mSogJ8V4Tv-9uI8DzX1_eQe8KUmZKs1AJYtU8KvTxn6VVSMJDwKTChsHpSniA73EEuk3f5XOmF4ZFlTXrFaYuQ7tpaqKhREXn-WklQBraSwT_u1414pfPGgnPS27OmCtN82JzHxyxntT_LBftWkIJ1yunPI4XkoNMHxLqhwcp2r9Xpkn8s6hA44Qv1E4P30tlGOXrUtc60rVJpkxlIKM-o",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "Zach Smallridge",
+          "uri": "https://maps.google.com/maps/contrib/100506307625154117911",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIo5utNQNNOLM_7-2Rm0uMS3xqznA2bWXrzWuB1h86UtiB9Aw=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICDv9ytQw&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICDv9ytQw!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-shTHOkZoAeSC7-n4-FPG_fGgnwYXLdm8r3GOvjuUqqx4TAidJh3MNAj26Ob5Y6Zx84u6M8GY4gBrfn9RVJsj2OBVOk_gMeGA3qmlwYbUeK2pfvrSJ1I2GMLFhbGz3A7DyqjnQ3gGQuDohqmGjcSPFaQiUgD5uUY960_knnXwBTqobWUGLUZUsBqE-ofbqsh5kgNP_FJ1ovCnjNDzvtrofiGt32TabVxk_C6mHKY2afBZruC_pD_z2AtaInwmTQ-GOWae4CAw4rjIsVrz560Fl9Q1eNQ9f1hWbdoHC42Q_ydQ",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipOeCRF0fXffSSEZvr6K-1lFzXbbGSmIN2NN6HPv&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipOeCRF0fXffSSEZvr6K-1lFzXbbGSmIN2NN6HPv!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-uBNvVIZ4Jqio0wg6urOZw3Soe4IDBQHKy2PpFKSu03h1PiCqcPldTI3tO_c80yxud7qSY6QNmYUgX9aJsLJOwg2X1_mXRgrJMN4m-rRjY_YyUDGC67qwhvZd0MwH2DaW2stkCIKhb0n2udLyqt0DbuygdZW-cLWH2iCj3dy_A7LejmFRUgeTt5xgsDy3POrd8uXlmHIp8VA0-XGUCJXI9eFrefgpru0RRI_9R1MI1xzOFGmER0ErGTXSWve6ppoYqpE-VuLVSyK2ZId1RffN0ICZ7p1CeqAC3pSClZqAVCGg",
+      "widthPx": 1656,
+      "heightPx": 1244,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipPN1QEFSfPw-90a2moPkeym0MJ69EeSUBoRr1Xc&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipPN1QEFSfPw-90a2moPkeym0MJ69EeSUBoRr1Xc!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-tUS_aO4I5Vv-iUh6ZH3AYrWTWAlcju_fdysMSZRGjkSQE-B3rNi9QwCtD11YSAP6CsTn4SwiY5xA64Ki9Wq8LuyUfCVYmcK1dWAGso8xFIdFOSR-6VGfI6pZ5LRAZ9rfGiKQkMGIdFyCjt_e1nsHEmM-QQoAZ1SGy9Wv_K-K1BRus4QPmgmutyvEKXZ2aFLMa6fAPuFmFTeyMyi-U1YIbyM_ovAzbGXnPBkgPQ19NkldiEbK5oZZK8OQHYSqsxNAREkYPKYi3LqrVVtXtYP8Dg8Jd5j2S1FRHWhx5KbO8tOQ",
+      "widthPx": 1179,
+      "heightPx": 1334,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipMvKkz9XxLRey8PVlLNMvqBRugGIKt8Py61dnVW&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipMvKkz9XxLRey8PVlLNMvqBRugGIKt8Py61dnVW!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-sOqD_2OoGHb1swMNR2HZ2iIpir8_u3fSsmOr7FsQD69m283CSHaaCwf7c8sixkHgNWZsRYp4VAQ3vrevbcXM6uYWTCwrDXFLMUMG3MyETBoL7mUtfTuRRJFkNGNl4fgQG1Evvob9wO6Ko8lRKEzA4z_s6H55JbGu84ZuuC93IMdcn_75lXSf-W39KYlVeUvA-bYcGc9sokel20bn4qWXappUq2B5S60nbCMR3qauMy6w2bYWeMR2d8qZSTvYoOYfKEi9mv3bWfLyou7ARbdB9cT5lzG-FP9vNm1j0G4NAubA",
+      "widthPx": 4032,
+      "heightPx": 3024,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipPTeaB1gE8UhZZpF1LOTvjMFUrvIYCb7tqRXdjN&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipPTeaB1gE8UhZZpF1LOTvjMFUrvIYCb7tqRXdjN!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-sF-Q95f9_KZUbeZfLVxlR-_ugoMYJkYeGmPCk4QuiWTyQSDEh8NYE6YSSsSqE_4PwCS86jUBpcLR8MfsAfqpPvlrkWF_IkoVLHp-sIemIZ03ifS89UHqETQTkLKpICpJhw5PFiT-X4X7tfx7J15NwY0LyuSGt0Nftzp1dvaewf3BMh6XFoPPZj6AJhHdSf4m5Gj3BzFT6Z3JMJ-TaQrl5qP77UnhN8N-Ccq1fALJFudqBzUVnvZ63na2CBBRHFExv4q05QQy58N9eLNHbUX2jLJAjFyFYPFezNEC5e3wPQMg",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "Integrity Electrical Contracting of Florida Inc.",
+          "uri": "https://maps.google.com/maps/contrib/112521142137517339800",
+          "photoUri": "https://lh3.googleusercontent.com/a-/ALV-UjX9FANimsQHWXM6Xz1aIKgopASpnvY7W5Aqgeam4iRCnvZX-_8b=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sAF1QipNnOMf0J1aP8Vb69r0oyUp9SoWyMQJNlqMId7hK&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sAF1QipNnOMf0J1aP8Vb69r0oyUp9SoWyMQJNlqMId7hK!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    },
+    {
+      "name": "places/ChIJy-BZ5zTP54gRfo78eg_6t7g/photos/Ab43m-v6DHq8OwI96VtJ3sk6EK74naOOKKBUaQyQagbUG_KdKR0-5YSFUyI6qppxc1l4BE-gin8XJ-9NxEosWDUpRe2vt0a3K9Spu2j5OESAvuxwRZ1QrDTLBWiHf7DuVHMX1D9FnhDIx2pGrqwbCGZfkZW3HvkG7wVQUVumjW8xFif2T2ZmFmcWNpxUnEq1OOBr8XmmkUZYqu-WR6piTCCIQD76df85FFOAVRMfRol9N4D0YwqUOySrOcnpBNtJyHUEVNe41i3NQEBarNNHKEzLRqXyJ2QVA8376Ix-B5IL9j_bE06HWKsfWlfetSvKkRm2pSxSMlz-IUpnxS4HXABjtUHpcnoZmpkA991ZuBGcWt0eLkJ3UoCMZRHwY13PfZG6HrDAr1ssUPIhzMLcgxn59bpp4LYF_XfmGIrm2mhaTrv75NyE",
+      "widthPx": 3024,
+      "heightPx": 4032,
+      "authorAttributions": [
+        {
+          "displayName": "Zach Smallridge",
+          "uri": "https://maps.google.com/maps/contrib/100506307625154117911",
+          "photoUri": "https://lh3.googleusercontent.com/a/ACg8ocIo5utNQNNOLM_7-2Rm0uMS3xqznA2bWXrzWuB1h86UtiB9Aw=s100-p-k-no-mo"
+        }
+      ],
+      "flagContentUri": "https://www.google.com/local/imagery/report/?cb_client=maps_api_places.places_api&image_key=!1e10!2sCIHM0ogKEICAgICDv9ytgwE&hl=en-US",
+      "googleMapsUri": "https://www.google.com/maps/place//data=!3m4!1e2!3m2!1sCIHM0ogKEICAgICDv9ytgwE!2e10!4m2!3m1!1s0x88e7cf34e759e0cb:0xb8b7fa0f7afc8e7e"
+    }
+  ]
+}
